@@ -69,18 +69,16 @@ Hier is een voorbeeld van een eenvoudige Dockerfile die een webserver opzet met 
 Stap 1: Dockerfile maken
 Maak een nieuw bestand genaamd Dockerfile en voeg de volgende inhoud toe:
 
-
-
-# Gebruik een officiële Nginx-basisimage
+Gebruik een Nginx-basisimage
 FROM nginx:alpine
 
-# Kopieer de inhoud van de huidige directory naar de directory waar Nginx zijn bestanden serveert
+Kopieer de inhoud van de huidige directory naar de directory waar Nginx zijn bestanden serveert
 COPY . /usr/share/nginx/html
 
-# Stel de standaard poort in waar Nginx naar luistert
+Stel de standaard poort in waar Nginx naar luister
 EXPOSE 80
 
-# Start Nginx wanneer de container wordt gestart
+Start Nginx wanneer de container wordt gestart
 CMD ["nginx", "-g", "daemon off;"]
 
 Stap 2: Projectstructuur
