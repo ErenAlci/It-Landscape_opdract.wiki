@@ -97,7 +97,7 @@ In de index.html kun je een HTML-pagina plaatsen:
     <title>Hello, Docker!</title>
 </head>
 <body>
-    /* <h1>Hello, Docker!<h1> *\
+      h1 Hello, Docker! h1 (verandert naar titel grootte als ik de h1 met <> schrijf)
     <p>This is a simple web server running in a Docker container.</p>
 </body>
 </html>
