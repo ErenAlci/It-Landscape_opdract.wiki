@@ -115,3 +115,92 @@ Start een container op basis van de nieuwe image:
 
 docker run -d -p 8080:80 my-nginx-image
 Dit commando start een container in gedetacheerde modus (-d) en bindt poort 8080 van de host naar poort 80 van de container (-p 8080:80). Je kunt nu je webserver bezoeken door naar http://localhost:8080 te gaan in je webbrowser.
+
+Wat is Docker Compose?
+Docker Compose is een hulpmiddel waarmee je meerdere Docker-containers kunt definiëren en beheren die samen een applicatie vormen. Met een enkel docker-compose.yml bestand kun je alle services die je applicatie nodig heeft configureren, zoals databases, webservers, en backend-services, en deze allemaal samen starten en beheren met simpele commando's.
+
+Hoe wordt Docker Compose gebruikt?
+Docker Compose gebruikt een YAML-bestand (docker-compose.yml) om de configuratie van de applicatie vast te leggen. In dit bestand definieer je de services, netwerken en volumes die je applicatie nodig heeft. Vervolgens gebruik je de docker-compose commando's om deze configuratie te beheren, bijvoorbeeld docker-compose up om de services te starten en docker-compose down om ze te stoppen.
+
+Voorbeeld: Eenvoudig docker-compose.yml Bestand
+Hier is een voorbeeld van een docker-compose.yml bestand dat een eenvoudige omgeving opzet met een webserver (Nginx) en een database (MySQL).
+
+Stap 1: docker-compose.yml maken
+Maak een nieuw bestand genaamd docker-compose.yml en voeg de volgende inhoud toe:
+
+
+version: '3.8'
+
+services:
+  web:
+    image: nginx:alpine
+    ports:
+      - "8080:80"
+    volumes:
+      - ./html:/usr/share/nginx/html
+    depends_on:
+      - db
+
+  db:
+    image: mysql:5.7
+    environment:
+      MYSQL_ROOT_PASSWORD: example
+      MYSQL_DATABASE: exampledb
+      MYSQL_USER: exampleuser
+      MYSQL_PASSWORD: examplepass
+    volumes:
+      - db-data:/var/lib/mysql
+
+volumes:
+  db-data:
+Uitleg van de docker-compose.yml
+version: '3.8': Dit geeft de versie van het Docker Compose formaat aan.
+
+services: Hier definieer je de verschillende services die je applicatie nodig heeft.
+
+web: De webservice gebruikt de Nginx-alpine image.
+
+ports: Map poort 8080 op de host naar poort 80 in de container.
+volumes: Mount de lokale html directory naar de Nginx webroot.
+depends_on: Zorgt ervoor dat de db service gestart wordt voordat de web service.
+db: De databaseservice gebruikt de MySQL 5.7 image.
+
+environment: Stel de omgeving variabelen in voor de MySQL container om de root password, database, gebruiker, en wachtwoord te configureren.
+volumes: Gebruik een named volume db-data om de database gegevens op te slaan.
+volumes: Hier definieer je de named volumes die persistentie bieden voor de services.
+
+Stap 2: Projectstructuur
+Zorg ervoor dat je een directory hebt met de volgende structuur:
+
+project-directory/
+│
+├── docker-compose.yml
+└── html/
+    └── index.html
+Plaats een index.html in de html directory:
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hello, Docker Compose!</title>
+</head>
+<body>
+    <h1>Hello, Docker Compose!</h1>
+    <p>This is a simple web server running with a MySQL database in Docker containers.</p>
+</body>
+</html>
+
+Stap 3: Services starten
+Navigeer naar de directory waar het docker-compose.yml bestand zich bevindt en voer het volgende commando uit om de services te starten:
+
+
+docker-compose up
+Dit commando start alle gedefinieerde services en toont de log-output in je terminal. Je kunt de services in de achtergrond draaien met -d:
+
+
+docker-compose up -d
+Stap 4: Services stoppen
+Om de services te stoppen en de containers te verwijderen, gebruik je:
+
+
+docker-compose down
