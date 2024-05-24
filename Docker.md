@@ -185,7 +185,7 @@ Plaats een index.html in de html directory:
     <title>Hello, Docker Compose!</title>
 </head>
 <body>
-    <h1>Hello, Docker Compose!</h1>
+    h1 Hello, Docker Compose! h1 (hier ook word het heel groot dus schrijf ik het zonder <>)
     <p>This is a simple web server running with a MySQL database in Docker containers.</p>
 </body>
 </html>
