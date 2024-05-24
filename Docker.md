@@ -53,4 +53,67 @@ docker images
 Geeft een lijst van geïnstalleerde Docker-images weer. Bijvoorbeeld:
 
 docker images
-Deze commando's hebben verschillende opties om te verkennen. Je kunt meer ontdekken via de officiële documentatie of door --help toe te voegen aan de commando's
+Deze commando's hebben verschillende opties om te verkennen. Je kunt meer ontdekken via de officiële documentatie of door --help toe te voegen aan de commando's.
+
+Wat is een Dockerfile?
+
+Een Dockerfile is een tekstbestand dat een reeks instructies bevat voor Docker om een Docker-image te bouwen. Deze instructies specificeren welke basisimage gebruikt moet worden, welke bestanden gekopieerd moeten worden, welke commando's uitgevoerd moeten worden, en meer. Een Dockerfile maakt het mogelijk om een omgeving te definiëren die consistent en reproduceerbaar is, waardoor de applicatie hetzelfde werkt ongeacht waar het wordt uitgevoerd.
+
+Hoe wordt een Dockerfile gebruikt?
+
+Een Dockerfile wordt gebruikt om een Docker-image te bouwen door het commando docker build uit te voeren. Dit commando leest de instructies in de Dockerfile en voert ze in volgorde uit om een image te maken. Deze image kan vervolgens gebruikt worden om containers te starten met het docker run commando.
+
+Voorbeeld Dockerfile: Eenvoudige Webserver
+Hier is een voorbeeld van een eenvoudige Dockerfile die een webserver opzet met behulp van Nginx:
+
+Stap 1: Dockerfile maken
+Maak een nieuw bestand genaamd Dockerfile en voeg de volgende inhoud toe:
+
+
+
+# Gebruik een officiële Nginx-basisimage
+FROM nginx:alpine
+
+# Kopieer de inhoud van de huidige directory naar de directory waar Nginx zijn bestanden serveert
+COPY . /usr/share/nginx/html
+
+# Stel de standaard poort in waar Nginx naar luistert
+EXPOSE 80
+
+# Start Nginx wanneer de container wordt gestart
+CMD ["nginx", "-g", "daemon off;"]
+
+Stap 2: Projectstructuur
+Zorg ervoor dat je een directory hebt met een Dockerfile en een index.html bestand. Bijvoorbeeld:
+
+
+project-directory/
+│
+├── Dockerfile
+└── index.html
+In de index.html kun je een HTML-pagina plaatsen:
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hello, Docker!</title>
+</head>
+<body>
+    <h1>Hello, Docker!</h1>
+    <p>This is a simple web server running in a Docker container.</p>
+</body>
+</html>
+Stap 3: Docker-image bouwen
+Navigeer naar de directory waar de Dockerfile zich bevindt en voer het volgende commando uit om de Docker-image te bouwen:
+
+
+
+docker build -t my-nginx-image .
+Dit commando bouwt een Docker-image genaamd my-nginx-image op basis van de instructies in de Dockerfile.
+
+Stap 4: Docker-container starten
+Start een container op basis van de nieuwe image:
+
+
+docker run -d -p 8080:80 my-nginx-image
+Dit commando start een container in gedetacheerde modus (-d) en bindt poort 8080 van de host naar poort 80 van de container (-p 8080:80). Je kunt nu je webserver bezoeken door naar http://localhost:8080 te gaan in je webbrowser.
