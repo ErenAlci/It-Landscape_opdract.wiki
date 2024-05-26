@@ -5,8 +5,6 @@ Zorg ervoor dat je Docker geïnstalleerd hebt op je machine. Je kunt Docker down
 2. Creëer een Docker Compose bestand
 Maak een nieuwe map aan voor je project, bijvoorbeeld wordpress-docker, en maak hierin een bestand genaamd docker-compose.yml. Plaats de volgende inhoud in dit bestand:
 
-yaml
-Copy code
 version: '3.1'
 
 services:
@@ -48,6 +46,8 @@ Dit commando downloadt de benodigde Docker images en start de containers voor Wo
 
 4. Installeer WordPress
 Open je webbrowser en ga naar http://localhost:8080. Je ziet nu het installatieproces van WordPress. Volg de stappen om WordPress te installeren:
+![Screenshot (224)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/629b2d0f-55f6-4f9d-b596-a2f6616e0395)
+
 
 Selecteer je taal en klik op "Doorgaan".
 Vul de database details in zoals aangegeven in je docker-compose.yml bestand:
@@ -58,6 +58,8 @@ Database Host: db
 Table Prefix: wp_
 Klik op "Submit" en daarna op "Run the installation".
 Vul de vereiste informatie in voor je website zoals de sitetitel, gebruikersnaam, wachtwoord en e-mailadres en klik op "Install WordPress".
+![Screenshot (223)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/f04a5ef7-0415-4176-9be8-00911c54fc35)
+ 
 
 5. Maak een pagina over jezelf
 Log in op je WordPress-dashboard (te bereiken via http://localhost:8080/wp-admin met de door jou aangemaakte gebruikersnaam en wachtwoord). Volg deze stappen om een pagina te maken:
@@ -79,22 +81,19 @@ Resultaat
 Beschrijving van het eindresultaat en eventuele screenshots van de WordPress-pagina.
 Voorbeeld van een Markdown documentatie
 markdown
-Copy code
-# WordPress met Docker
+WordPress met Docker
 
-## Introductie
+Introductie:
 In dit project zet ik een WordPress-website op met behulp van Docker. Deze website fungeert als een online versie van mijn cv.
 
-## Vereisten
+Vereisten:
 - Docker
 
-## Stappenplan
+ Stappenplan:
 
 ### 1. Docker Compose bestand
 Creëer een bestand `docker-compose.yml` met de volgende inhoud:
 
-
-# (Hier komt de inhoud van je docker-compose.yml bestand)
 2. Start Docker containers
 Navigeer naar de map met je docker-compose.yml bestand en voer het volgende commando uit:
 
