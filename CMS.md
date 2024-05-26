@@ -36,11 +36,13 @@ services:
 volumes:
   wordpress_data:
   db_data:
+
+
+
 3. Start Docker containers
 Navigeer in je terminal naar de map waar je docker-compose.yml hebt opgeslagen en voer het volgende commando uit om de containers te starten:
 
-sh
-Copy code
+
 docker-compose up -d
 Dit commando downloadt de benodigde Docker images en start de containers voor WordPress en MySQL. De -d vlag zorgt ervoor dat de containers op de achtergrond draaien.
 
