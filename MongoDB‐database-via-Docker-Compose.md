@@ -1,4 +1,4 @@
-Het opzetten van een MongoDB-database via Docker Compose is vrij eenvoudig en kan in een paar stappen worden gedaan. Hier is een voorbeeld van hoe je dit kunt doen:
+# Het opzetten van een MongoDB-database via Docker Compose is vrij eenvoudig en kan in een paar stappen worden gedaan. Hier is een voorbeeld van hoe je dit kunt doen:
 
 Installeer Docker en Docker Compose: Zorg ervoor dat Docker en Docker Compose zijn geïnstalleerd op je systeem.
 
