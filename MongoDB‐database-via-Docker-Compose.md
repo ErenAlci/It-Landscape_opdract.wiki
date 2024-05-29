@@ -31,7 +31,7 @@ image specificeert de Docker-image die moet worden gebruikt. In dit geval gebrui
 container_name geeft de naam van de container aan.
 ports maakt de MongoDB-poort 27017 toegankelijk vanaf de host.
 volumes zorgt ervoor dat de MongoDB-gegevens worden opgeslagen op een Docker Volume zodat ze persistent zijn.
-**Start Docker Compose: Om de MongoDB-container te starten, gebruik je het volgende commando in de directory waar je docker-compose.yml is opgeslagen:**
+Start Docker Compose: Om de MongoDB-container te starten, gebruik je het volgende commando in de directory waar je docker-compose.yml is opgeslagen:
 
 **docker-compose up -d**
 De -d optie zorgt ervoor dat de containers op de achtergrond worden gestart (detached mode).
