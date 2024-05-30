@@ -43,7 +43,9 @@ Een CMS speelt een cruciale rol in het moderne webbeheer, waardoor organisaties 
 
 Stappenplan voor het opzetten van WordPress met Docker
 1. Vereisten
-Zorg ervoor dat je Docker geïnstalleerd hebt op je machine. Je kunt Docker downloaden en installeren vanaf de officiële website.
+Zorg ervoor dat je Docker geïnstalleerd hebt op je machine. Je kunt Docker downloaden en installeren vanaf de officiële website. (https://www.docker.com/products/docker-desktop/)
+
+![Screenshot (227)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/89b4ee17-b9bc-4a14-a2b5-c196c41058ab)
 
 2. Creëer een Docker Compose bestand
 Maak een nieuwe map aan voor je project, bijvoorbeeld wordpress-docker, en maak hierin een bestand genaamd docker-compose.yml. Plaats de volgende inhoud in dit bestand:
