@@ -40,21 +40,22 @@ Gebruik dit om een container te maken en uit te voeren op basis van een image. B
 
 * **docker run <image_naam>**
 * **docker build**
-* **Gebruik dit om een Docker-image te bouwen vanuit een Dockerfile. Bijvoorbeeld:**
-* ***
+Gebruik dit om een Docker-image te bouwen vanuit een Dockerfile. Bijvoorbeeld:
 
 
-php
 
-docker build -t <image_naam> <pad_naar_Dockerfile>
-docker ps
+**docker build -t <image_naam> <pad_naar_Dockerfile>**
+**docker ps**
+
 Toont de actieve containers op het systeem. Bijvoorbeeld:
 
-docker ps
-docker images
+**docker ps**
+**docker images**
+
 Geeft een lijst van geïnstalleerde Docker-images weer. Bijvoorbeeld:
 
-docker images
+**docker images**
+
 Deze commando's hebben verschillende opties om te verkennen. Je kunt meer ontdekken via de officiële documentatie of door --help toe te voegen aan de commando's.
 
 Wat is een Dockerfile?
@@ -72,6 +73,7 @@ Stap 1: Dockerfile maken
 Maak een nieuw bestand genaamd Dockerfile en voeg de volgende inhoud toe:
 
 Gebruik een Nginx-basisimage
+
 FROM nginx:alpine
 
 Kopieer de inhoud van de huidige directory naar de directory waar Nginx zijn bestanden serveert
