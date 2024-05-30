@@ -38,9 +38,11 @@ docker run
 Gebruik dit om een container te maken en uit te voeren op basis van een image. Bijvoorbeeld:
 
 
-docker run <image_naam>
-docker build
-Gebruik dit om een Docker-image te bouwen vanuit een Dockerfile. Bijvoorbeeld:
+* **docker run <image_naam>**
+* **docker build**
+* **Gebruik dit om een Docker-image te bouwen vanuit een Dockerfile. Bijvoorbeeld:**
+* ***
+
 
 php
 
@@ -204,3 +206,5 @@ Om de services te stoppen en de containers te verwijderen, gebruik je:
 
 
 docker-compose down
+
+***
