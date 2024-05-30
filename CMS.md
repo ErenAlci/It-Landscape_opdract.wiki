@@ -5,27 +5,30 @@ Een Content Management Systeem (CMS) is een softwaretoepassing of set van gerela
 Basisfunctionaliteiten van een CMS
 Contentcreatie en -bewerking
 
-WYSIWYG-editors: Gebruikers kunnen content maken en bewerken met een "What You See Is What You Get"-editor, die het mogelijk maakt om tekst, afbeeldingen, video's en andere media-inhoud te bewerken zoals ze op de uiteindelijke webpagina zullen verschijnen.
+### WYSIWYG-editors: Gebruikers kunnen content maken en bewerken met een "What You See Is What You Get"-editor, die het mogelijk maakt om tekst, afbeeldingen, video's en andere media-inhoud te bewerken zoals ze op de uiteindelijke webpagina zullen verschijnen.
 Sjablonen en thema's: CMS's bieden vaak kant-en-klare sjablonen en thema's die de lay-out en het ontwerp van de website bepalen.
 Contentorganisatie
 
-Categorisatie en tagging: Content kan worden georganiseerd in categorieën en voorzien van tags om de vindbaarheid en het beheer te vergemakkelijken.
+### Categorisatie en tagging: Content kan worden georganiseerd in categorieën en voorzien van tags om de vindbaarheid en het beheer te vergemakkelijken.
 Versiebeheer: Hiermee kunnen gebruikers verschillende versies van een document opslaan, bekijken en terugzetten.
 Publicatie en distributie
 
-Publicatieschema's: Gebruikers kunnen instellen wanneer content wordt gepubliceerd en voor hoe lang het zichtbaar blijft.
+### Publicatieschema's: Gebruikers kunnen instellen wanneer content wordt gepubliceerd en voor hoe lang het zichtbaar blijft.
 SEO-tools: CMS's bevatten vaak hulpmiddelen om de zoekmachineoptimalisatie te verbeteren, zoals meta-tags, beschrijvingen en trefwoorden.
 Gebruikersbeheer en rechten
 
-Toegangscontrole: Verschillende gebruikers kunnen verschillende niveaus van toegang en rechten hebben, zoals beheerders, redacteuren en auteurs.
+### Toegangscontrole: Verschillende gebruikers kunnen verschillende niveaus van toegang en rechten hebben, zoals beheerders, redacteuren en auteurs.
 Gebruikersrollen en -permissies: Bepaal wie wat kan doen binnen het CMS, waardoor een georganiseerde en veilige workflow wordt gewaarborgd.
-Populaire CMS-platformen
-WordPress: Verreweg het meest populaire CMS ter wereld, bekend om zijn gebruiksvriendelijkheid en enorme bibliotheek van plugins en thema's.
-Joomla!: Een krachtig CMS dat bekend staat om zijn flexibiliteit en uitgebreide mogelijkheden voor gebruikersbeheer.
-Drupal: Vooral gebruikt voor complexe en uitgebreide websites, met sterke mogelijkheden voor maatwerk en uitbreiding.
-Shopify: Gespecialiseerd in e-commerce, biedt een volledige oplossing voor het opzetten en beheren van online winkels.
-Magento: Een ander populair e-commerce CMS, vooral geschikt voor grotere bedrijven met complexe productcatalogi.
-Voordelen van een CMS
+
+
+### Populaire CMS-platformen
+WordPress
+Joomla!
+Drupal
+Shopify
+Magento
+
+### Voordelen van een CMS
 Gebruiksgemak: Gebruikers hoeven geen experts te zijn in webontwikkeling om content te creëren en te beheren.
 Snelheid: Versnelt het proces van contentcreatie en -publicatie aanzienlijk.
 Flexibiliteit en schaalbaarheid: CMS's kunnen worden uitgebreid en aangepast naarmate de behoeften van de website veranderen.
@@ -36,7 +39,7 @@ Beperkingen in maatwerk: Hoewel CMS's veel flexibiliteit bieden, kunnen zeer spe
 Prestatieproblemen: Bij het toevoegen van te veel plugins of het gebruik van complexe thema's kan de prestaties van de website beïnvloed worden.
 Een CMS speelt een cruciale rol in het moderne webbeheer, waardoor organisaties van elke grootte efficiënt hun digitale aanwezigheid kunnen beheren en uitbreiden.
 
-# Hoe Werkt CMS? 
+### # Hoe Werkt CMS? 
 
 Stappenplan voor het opzetten van WordPress met Docker
 1. Vereisten
