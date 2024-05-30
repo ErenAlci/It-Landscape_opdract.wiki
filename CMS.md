@@ -1,4 +1,4 @@
-**# Inleiding CMS**
+# Inleiding CMS
 
 Een Content Management Systeem (CMS) is een softwaretoepassing of set van gerelateerde programma's die worden gebruikt om digitale content te creëren en te beheren. CMS's zijn ontworpen om gebruikers in staat te stellen gemakkelijk webpagina's, blogs, nieuwsartikelen en andere vormen van content te maken en te bewerken zonder dat ze uitgebreide technische kennis nodig hebben. Hier is een overzicht van de belangrijkste aspecten van een CMS:
 
