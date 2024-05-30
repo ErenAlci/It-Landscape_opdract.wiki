@@ -34,12 +34,15 @@ Docker-documentatie: https://docs.docker.com/
 Docker-forums: https://forums.docker.com/
 Stack Overflow: https://stackoverflow.com/questions/tagged/docker
 Basiscommando's
-docker run
+**docker run**
+
 Gebruik dit om een container te maken en uit te voeren op basis van een image. Bijvoorbeeld:
 
 
 * **docker run <image_naam>**
 * **docker build**
+
+
 Gebruik dit om een Docker-image te bouwen vanuit een Dockerfile. Bijvoorbeeld:
 
 
@@ -105,12 +108,13 @@ In de index.html kun je een HTML-pagina plaatsen:
     <p>This is a simple web server running in a Docker container.</p>
 </body>
 </html>
+
 Stap 3: Docker-image bouwen
 Navigeer naar de directory waar de Dockerfile zich bevindt en voer het volgende commando uit om de Docker-image te bouwen:
 
 
+**docker build -t my-nginx-image .**
 
-docker build -t my-nginx-image .
 Dit commando bouwt een Docker-image genaamd my-nginx-image op basis van de instructies in de Dockerfile.
 
 Stap 4: Docker-container starten
