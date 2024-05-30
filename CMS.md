@@ -116,10 +116,14 @@ Vul de vereiste informatie in voor je website zoals de sitetitel, gebruikersnaam
 5. Maak een pagina over jezelf
 Log in op je WordPress-dashboard (te bereiken via http://localhost:8080/wp-admin met de door jou aangemaakte gebruikersnaam en wachtwoord). Volg deze stappen om een pagina te maken:
 
-Ga naar Pages > Add New.
-Geef de pagina een titel zoals "Over Mij" of "Mijn CV".
-Voeg inhoud toe over jezelf, zoals je naam, achtergrond, vaardigheden, werkervaring en opleiding.
-Klik op "Publish" om de pagina live te zetten.
+1. Ga naar Pages > Add New.
+2. Geef de pagina een titel zoals "Over Mij" of "Mijn CV".
+3. Voeg inhoud toe over jezelf, zoals je naam, achtergrond, vaardigheden, werkervaring en opleiding.
+4. Klik op "Publish" om de pagina live te zetten.
+
+
+
+
 6. Documenteer je stappen op GitHub Wiki
 Maak een repository aan op GitHub als je die nog niet hebt. Voeg een Wiki toe aan je repository en documenteer alle stappen die je hebt genomen. Je kunt Markdown gebruiken om de tekst op te maken. Een voorbeeldstructuur kan zijn:
 
