@@ -113,7 +113,7 @@ Vul de vereiste informatie in voor je website zoals de sitetitel, gebruikersnaam
 ![Screenshot (223)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/f04a5ef7-0415-4176-9be8-00911c54fc35)
  
 
-5. Maak een pagina over jezelf
+**5. Maak een pagina over jezelf**
 Log in op je WordPress-dashboard (te bereiken via http://localhost:8080/wp-admin met de door jou aangemaakte gebruikersnaam en wachtwoord). Volg deze stappen om een pagina te maken:
 
 * Ga naar Pages > Add New.
@@ -121,46 +121,6 @@ Log in op je WordPress-dashboard (te bereiken via http://localhost:8080/wp-admin
 * Voeg inhoud toe over jezelf, zoals je naam, achtergrond, vaardigheden, werkervaring en opleiding.
 * Klik op "Publish" om de pagina live te zetten.
 
-
-
-
-6. Documenteer je stappen op GitHub Wiki
-Maak een repository aan op GitHub als je die nog niet hebt. Voeg een Wiki toe aan je repository en documenteer alle stappen die je hebt genomen. Je kunt Markdown gebruiken om de tekst op te maken. Een voorbeeldstructuur kan zijn:
-
-Introductie
-Korte beschrijving van het project en het doel.
-Vereisten
-Softwarevereisten zoals Docker.
-Stappenplan
-Gedetailleerde stappen om de containers op te zetten en WordPress te installeren.
-Resultaat
-Beschrijving van het eindresultaat en eventuele screenshots van de WordPress-pagina.
-Voorbeeld van een Markdown documentatie
-markdown
-WordPress met Docker
-
-Introductie:
-In dit project zet ik een WordPress-website op met behulp van Docker. Deze website fungeert als een online versie van mijn cv.
-
-Vereisten:
-- Docker
-
- Stappenplan:
-
-### 1. Docker Compose bestand
-Creëer een bestand `docker-compose.yml` met de volgende inhoud:
-
-2. Start Docker containers
-Navigeer naar de map met je docker-compose.yml bestand en voer het volgende commando uit:
-
-
-
-docker-compose up -d
-3. Installeer WordPress
-Open je webbrowser en ga naar http://localhost:8080 en volg de installatie-instructies.
-
-4. Maak een pagina over jezelf
-Log in op je WordPress-dashboard en maak een nieuwe pagina aan met informatie over jezelf.
 
 Resultaat
 Hieronder zie je een screenshot van de gemaakte pagina:
