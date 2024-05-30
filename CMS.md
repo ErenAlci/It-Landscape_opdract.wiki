@@ -80,6 +80,10 @@ volumes:
   wordpress_data:
   db_data:
 
+Voorbeeld: 
+
+![Screenshot (226)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/ea9656af-6628-495c-ad54-5861fcaaaa48)
+
 
 
 3. Start Docker containers
