@@ -50,37 +50,37 @@ Zorg ervoor dat je Docker geïnstalleerd hebt op je machine. Je kunt Docker down
 2. Creëer een Docker Compose bestand
 Maak een nieuwe map aan voor je project, bijvoorbeeld wordpress-docker, en maak hierin een bestand genaamd docker-compose.yml. Plaats de volgende inhoud in dit bestand:
 
-`version: 3.1`
+<version: 3.1
 
-`services:`
+services:
 
-  `wordpress:`
-    `image: wordpress:latest`
-    `restart: always`
-    `ports:`
-      `8080:80`
-    `environment:`
-      `WORDPRESS_DB_HOST: db`
-      `WORDPRESS_DB_USER: exampleuser`
-      `WORDPRESS_DB_PASSWORD: examplepass`
-      `WORDPRESS_DB_NAME: exampledb`
-    `volumes:`
-      `wordpress_data:/var/www/html`
+  wordpress:
+    image: wordpress:latest
+    restart: always
+    ports:
+      8080:80
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_USER: exampleuser
+      WORDPRESS_DB_PASSWORD: examplepass
+      WORDPRESS_DB_NAME: exampledb
+    volumes:
+      wordpress_data:/var/www/html
 
-  `db:`
-    `image: mysql:5.7`
-    `restart: always`
-    `environment:`
-      `MYSQL_DATABASE: exampledb`
-      `MYSQL_USER: exampleuser`
-      `MYSQL_PASSWORD: examplepass`
-      `MYSQL_ROOT_PASSWORD: somerootpassword`
-    `volumes:`
-      `db_data:/var/lib/mysql`
+  db:
+    image: mysql:5.7
+    restart: always
+    environment:
+      MYSQL_DATABASE: exampledb
+      MYSQL_USER: exampleuser
+      MYSQL_PASSWORD: examplepass
+      MYSQL_ROOT_PASSWORD: somerootpassword
+    volumes:
+      db_data:/var/lib/mysql
 
-`volumes:`
-  `wordpress_data:`
-  `db_data:`
+volumes:
+  wordpress_data:
+  db_data: >
 
 Voorbeeld: 
 
