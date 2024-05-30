@@ -5,19 +5,19 @@ Een Content Management Systeem (CMS) is een softwaretoepassing of set van gerela
 Basisfunctionaliteiten van een CMS
 Contentcreatie en -bewerking
 
-### WYSIWYG-editors : Gebruikers kunnen content maken en bewerken met een "What You See Is What You Get"-editor, die het mogelijk maakt om tekst, afbeeldingen, video's en andere media-inhoud te bewerken zoals ze op de uiteindelijke webpagina zullen verschijnen.
+**WYSIWYG-editors **: Gebruikers kunnen content maken en bewerken met een "What You See Is What You Get"-editor, die het mogelijk maakt om tekst, afbeeldingen, video's en andere media-inhoud te bewerken zoals ze op de uiteindelijke webpagina zullen verschijnen.
 Sjablonen en thema's: CMS's bieden vaak kant-en-klare sjablonen en thema's die de lay-out en het ontwerp van de website bepalen.
 Contentorganisatie
 
-### Categorisatie en tagging: Content kan worden georganiseerd in categorieën en voorzien van tags om de vindbaarheid en het beheer te vergemakkelijken.
+**Categorisatie en tagging**: Content kan worden georganiseerd in categorieën en voorzien van tags om de vindbaarheid en het beheer te vergemakkelijken.
 Versiebeheer: Hiermee kunnen gebruikers verschillende versies van een document opslaan, bekijken en terugzetten.
 Publicatie en distributie
 
-### Publicatieschema's: Gebruikers kunnen instellen wanneer content wordt gepubliceerd en voor hoe lang het zichtbaar blijft.
+**Publicatieschema's**: Gebruikers kunnen instellen wanneer content wordt gepubliceerd en voor hoe lang het zichtbaar blijft.
 SEO-tools: CMS's bevatten vaak hulpmiddelen om de zoekmachineoptimalisatie te verbeteren, zoals meta-tags, beschrijvingen en trefwoorden.
 Gebruikersbeheer en rechten
 
-### Toegangscontrole: Verschillende gebruikers kunnen verschillende niveaus van toegang en rechten hebben, zoals beheerders, redacteuren en auteurs.
+**Toegangscontrole**: Verschillende gebruikers kunnen verschillende niveaus van toegang en rechten hebben, zoals beheerders, redacteuren en auteurs.
 Gebruikersrollen en -permissies: Bepaal wie wat kan doen binnen het CMS, waardoor een georganiseerde en veilige workflow wordt gewaarborgd.
 
 
