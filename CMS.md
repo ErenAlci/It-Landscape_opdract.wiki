@@ -22,11 +22,11 @@ Gebruikersrollen en -permissies: Bepaal wie wat kan doen binnen het CMS, waardoo
 
 
 ### Populaire CMS-platformen
-WordPress
-Joomla!
-Drupal
-Shopify
-Magento
+* WordPress
+* Joomla!
+* Drupal
+* Shopify
+* Magento
 
 ### Voordelen van een CMS
 Gebruiksgemak: Gebruikers hoeven geen experts te zijn in webontwikkeling om content te creëren en te beheren.
