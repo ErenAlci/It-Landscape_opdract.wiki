@@ -5,7 +5,7 @@ Een Content Management Systeem (CMS) is een softwaretoepassing of set van gerela
 Basisfunctionaliteiten van een CMS
 Contentcreatie en -bewerking
 
-**WYSIWYG-editors **: Gebruikers kunnen content maken en bewerken met een "What You See Is What You Get"-editor, die het mogelijk maakt om tekst, afbeeldingen, video's en andere media-inhoud te bewerken zoals ze op de uiteindelijke webpagina zullen verschijnen.
+**WYSIWYG-editors**: Gebruikers kunnen content maken en bewerken met een "What You See Is What You Get"-editor, die het mogelijk maakt om tekst, afbeeldingen, video's en andere media-inhoud te bewerken zoals ze op de uiteindelijke webpagina zullen verschijnen.
 Sjablonen en thema's: CMS's bieden vaak kant-en-klare sjablonen en thema's die de lay-out en het ontwerp van de website bepalen.
 Contentorganisatie
 
