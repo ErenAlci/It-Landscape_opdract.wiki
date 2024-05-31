@@ -150,19 +150,19 @@ version:
 Starten:
 
 
-docker-compose up
+`docker-compose up`
 
 Start alle diensten gedefinieerd in het docker-compose.yml bestand.
 
 Stoppen:
-docker-compose down
+`docker-compose down`
 
 Stopt en verwijdert alle containers, netwerken, en volumes gedefinieerd in het bestand.
 
 Logs Bekijken:
 
 
-docker-compose logs
+`docker-compose logs`
 
 Bekijk de logs van alle diensten in de compose applicatie.
 
