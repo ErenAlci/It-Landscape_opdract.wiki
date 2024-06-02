@@ -22,40 +22,38 @@ Pakketbeheer: Docker kan worden geïnstalleerd via de officiële pakketbeheerder
 Script-gebaseerde Installatie: Voor Linux is er een eenvoudig script beschikbaar dat Docker automatisch installeert met één enkele command.
 Handleiding van de installatie van Docker
 Voorbereiding: Update het pakketbeheer en installeer noodzakelijke afhankelijkheden.
-sh
-Copy code
+
+
 sudo apt-get update
 sudo apt-get install apt-transport-https ca-certificates curl gnupg lsb-release
 Docker Repository Toevoegen: Voeg de officiële Docker repository toe.
-sh
-Copy code
+
+
 curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
 echo "deb [arch=amd64 signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
 Docker Installeren: Installeer Docker Engine.
-sh
-Copy code
+
+
 sudo apt-get update
 sudo apt-get install docker-ce docker-ce-cli containerd.io
 Basiscommando's
 Essentiële commando's met uitleg
 docker run: Start een nieuwe container.
 
-sh
-Copy code
+
 docker run -d -p 80:80 nginx
+
 Dit commando start een Nginx container in detached mode (-d) en bindt poort 80 van de host naar poort 80 van de container.
 
 docker ps: Lijst de actieve containers.
 
-sh
-Copy code
+
 docker ps
+
 Geeft een lijst van draaiende containers, inclusief details zoals container ID, image, status, en geporteerde poorten.
 
 docker stop: Stop een draaiende container.
 
-sh
-Copy code
 docker stop <container_id>
 Stopt de container met het opgegeven ID.
 
@@ -66,22 +64,18 @@ Argumenten: Vaak worden images of container ID’s als argumenten doorgegeven aa
 Voorbeelden
 docker run:
 
-sh
-Copy code
+
 docker run -it ubuntu bash
 Start een interactieve terminal (-it) binnen een Ubuntu container en opent een bash shell.
 
 docker logs:
 
-sh
-Copy code
 docker logs <container_id>
 Bekijk de logs van een specifieke container.
 
 docker rm:
 
-sh
-Copy code
+
 docker rm <container_id>
 Verwijdert een gestopte container.
 
@@ -91,8 +85,7 @@ Definitiebestand: Een Dockerfile is een tekstbestand met instructies om een Dock
 Layered Build: Elke instructie in een Dockerfile vertegenwoordigt een laag in de uiteindelijke Docker image.
 Reproduceerbaarheid: Zorgt voor een consistente build omgeving, waardoor dezelfde image altijd opnieuw kan worden gebouwd.
 Voorbeeld die uitlegt wat de stappen zijn
-Dockerfile
-Copy code
+
 # Gebruik de officiële Ubuntu image als basis
 FROM ubuntu:20.04
 
