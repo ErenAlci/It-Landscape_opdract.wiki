@@ -124,4 +124,5 @@ Log in op je WordPress-dashboard (te bereiken via http://localhost:8080/wp-admin
 
 Resultaat
 Hieronder zie je een screenshot van de gemaakte pagina:
-![Screenshot (222)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/af0b0d32-658c-491b-8463-4c9139591ae1)
+![Screenshot (244)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/296d6b43-e5d5-43f8-b155-5cc978b1c775)
+
