@@ -30,7 +30,7 @@ Controleer de installatie door een Command Prompt te openen en het volgende comm
 
 ### Basis-Commandos voor docker:
 Controleer Docker Versie:
-docker --version
+`docker --version`
 ![Screenshot (246)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/45192a02-352e-4a41-9927-6512653e9cef)
 
 
