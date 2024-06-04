@@ -28,6 +28,8 @@ Controleer de installatie door een Command Prompt te openen en het volgende comm
 
 `docker run hello-world`
 
+### Basis-Commandos voor docker:
+
 
 
 
