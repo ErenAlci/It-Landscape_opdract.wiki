@@ -32,7 +32,9 @@ Controleer de installatie door een Command Prompt te openen en het volgende comm
 **Controleer Docker Versie:**
 `docker --version`
 
-![Screenshot (246)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/45192a02-352e-4a41-9927-6512653e9cef)
+![Screenshot (246)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/e076066c-ee18-4867-95ee-6c2e580ee1d2)
+
+
 
 
 **Hulp bij Docker:**
