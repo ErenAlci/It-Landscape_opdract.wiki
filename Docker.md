@@ -79,5 +79,5 @@ Je maakt dus een map aan op je computer en geeft die een naam bv 'docker test'.
 Open dan je teksteditor en maak daar een nieuw bestand aan met de naam DockerFile.
 Sla deze op in je map.
 Het zou er nu moeten uit zien:
-![Screenshot (251)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/d0457c05-2f75-4dc2-84ab-7122ce6b131c)
+![Screenshot (251)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/1db6766f-89ef-432f-880f-4dc2ec7bf5f7)
 
