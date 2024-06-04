@@ -61,3 +61,13 @@ Controleer de installatie door een Command Prompt te openen en het volgende comm
 ### Dockerfile:
 
 Een Dockerfile is een tekstbestand dat instructies bevat voor het bouwen van een Docker-afbeelding. Het specificeert de basisbestanden, configuraties en stappen die nodig zijn om een containeromgeving te creëren. Dit bestand is een essentieel onderdeel van het automatiseren van het bouwen van Docker-afbeeldingen.
+
+**Hoe ziet een dockerfile eruit?**
+Hier een voorbeeld:
+
+`FROM php:8.1-apache`
+
+`RUN echo "Hallo wereld!" > /var/www/html/index.php`
+
+`RUN apt update`
+`RUN apt -y install vim`
