@@ -49,3 +49,11 @@ Controleer de installatie door een Command Prompt te openen en het volgende comm
 
 **Voorbeeld:**
 `docker run -d --name eren boom`
+
+**Lijst van Actieve Containers:**
+`docker ps`
+![Screenshot (249)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/70b9c172-1272-4266-9e7d-0b44cc234529)
+
+**Lijst van Alle Containers (inclusief gestopte containers):**
+`docker ps -a`
+![Screenshot (250)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/43f55595-0fd8-46ca-8cdf-40794347ad61)
