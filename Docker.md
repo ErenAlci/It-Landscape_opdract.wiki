@@ -83,3 +83,7 @@ Het zou er nu moeten uit zien:
 
 ![Screenshot (251)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/1db6766f-89ef-432f-880f-4dc2ec7bf5f7)
 
+Nu gaan we het image bouwen met het 'docker build' commando.
+Voer het bouwen van je image uit met het commando:
+
+`docker build -t <naam van image> <locatie van dockerfile>`
