@@ -7,4 +7,10 @@ In theorie krijg je ook grafische applicaties aan de praat met docker.
 Docker werkt met containertechnologie.
 
 ### Wat is een container? 
+Eenvoudig gezegd is een Docker container een geïsoleerde ruimte voor een applicatie om te draaien zonder de rest van het systeem te beïnvloeden. Deze eenheid van software verpakt alle code en dependencies, zodat die gemakkelijk van de ene applicatie naar de andere kan worden overgezet.
+
+Hier is een voorbeeld van één container en ook waar je de containers ziet op docker hub:
+![Screenshot (245)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/132a9c06-f88f-4f86-96a4-48cfb660e518)
+
+
 
