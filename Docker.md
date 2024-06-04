@@ -29,13 +29,15 @@ Controleer de installatie door een Command Prompt te openen en het volgende comm
 `docker run hello-world`
 
 ### Basis-Commandos voor docker:
-Controleer Docker Versie:
+**Controleer Docker Versie:**
 `docker --version`
+
 ![Screenshot (246)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/45192a02-352e-4a41-9927-6512653e9cef)
 
 
-Hulp bij Docker:
+**Hulp bij Docker:**
 `docker --help`
+
 ![Screenshot (248)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/cadaccef-d5a7-40e7-9a10-681532c6d2d0)
 ![Screenshot (247)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/ec253f5c-ce8f-498a-b23c-d74c422406f6)
 
