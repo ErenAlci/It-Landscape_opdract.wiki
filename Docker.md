@@ -72,3 +72,7 @@ Hier een voorbeeld:
 
 `RUN apt update`
 `RUN apt -y install vim`
+
+**Hoe maak je dan een eigen Docker image?**
+
+
