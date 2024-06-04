@@ -74,5 +74,10 @@ Hier een voorbeeld:
 `RUN apt -y install vim`
 
 **Hoe maak je dan een eigen Docker image?**
-
+Je hebt als eerst docker op je toestel nodig en een teksteditor bv visual studio code.
+Je maakt dus een map aan op je computer en geeft die een naam bv 'docker test'.
+Open dan je teksteditor en maak daar een nieuw bestand aan met de naam DockerFile.
+Sla deze op in je map.
+Het zou er nu moeten uit zien:
+![Screenshot (251)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/d0457c05-2f75-4dc2-84ab-7122ce6b131c)
 
