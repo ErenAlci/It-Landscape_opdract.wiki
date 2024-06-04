@@ -87,3 +87,11 @@ Nu gaan we het image bouwen met het 'docker build' commando.
 Voer het bouwen van je image uit met het commando:
 
 `docker build -t <naam van image> <locatie van dockerfile>`
+
+Vervolgens kun je jouw PHP-image opstarten met het volgende commando, om even te testen
+
+`docker run -it -p 8080:80 --rm mijnimage`
+
+Als je nu naar 'http://localhost:8080' gaat, zul je als het goed is het volgende zien:
+![Screenshot (253)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/9b6566bb-bb37-4a73-a740-de08d0c68696)
+
