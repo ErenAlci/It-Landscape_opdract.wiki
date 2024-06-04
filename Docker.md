@@ -97,6 +97,6 @@ Als je nu naar 'http://localhost:8080' gaat, zul je als het goed is het volgende
 
 Dat is dus hoe we met onze dockerfile werken.
 
-**Wat is DockerCompose ?**
+### **Wat is DockerCompose ?**
 
 
