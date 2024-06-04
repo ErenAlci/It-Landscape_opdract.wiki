@@ -46,5 +46,6 @@ Controleer de installatie door een Command Prompt te openen en het volgende comm
 
 **Start een Container:**
 `docker run -d --name <container_naam> <afbeelding_naam>`
+
 **Voorbeeld:**
 `docker run -d --name eren boom`
