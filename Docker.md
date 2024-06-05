@@ -81,16 +81,23 @@ curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o 
 
 ### Basis-Commandos voor docker:
 
-`docker run`
+**`docker run`**
+
 De commando docker run word gebruikt om een container te starten van een opgegeven docker image.
 
 ![Screenshot (259)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/a13d8103-a8d4-4c11-a5dc-2bbc5c2c5d96)
 
-`docker build`
+**`docker build`**
 
 docker build commando word gebruikt om docker images te bouwen vanuit een docker file.
 
 ![Screenshot (260)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/e3da5446-8458-41ce-8446-289a3370a553)
+
+**`docker ps`**
+Docker ps geeft een lijst van draaiende conatiners. 
+Als je -a toevoegd toont hij ook alle gestopte containers.
+
+![Screenshot (261)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/2d7f2272-ed5e-40b2-93f1-86ab8024119a)
 
 
 **Controleer Docker Versie:**
