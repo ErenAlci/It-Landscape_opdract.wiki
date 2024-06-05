@@ -104,7 +104,9 @@ Navigeer in je terminal naar de map waar je docker-compose.yml hebt opgeslagen e
 Dit commando downloadt de benodigde Docker images en start de containers voor WordPress en MySQL. De -d vlag zorgt ervoor dat de containers op de achtergrond draaien.
 
 4. Installeer WordPress
-Open je webbrowser en ga naar http://localhost:8080. Je ziet nu het installatieproces van WordPress. Volg de stappen om WordPress te installeren:
+Open je webbrowser en ga naar http://localhost:8080. Je ziet nu het installatieproces van WordPress. 
+Volg de stappen om WordPress te installeren:
+
 ![Screenshot (224)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/629b2d0f-55f6-4f9d-b596-a2f6616e0395)
 
 
