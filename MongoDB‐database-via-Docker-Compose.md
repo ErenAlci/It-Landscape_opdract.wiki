@@ -53,7 +53,7 @@ Open je bestand die je 'docker-compose.yml' hebt genoemd en voeg deze code toe i
 
 ### Opstarten van de MongoDB container:
 
-Nu ga je naar de directory waar het bestand 'docker-compose.yml' is opgeslagen en voer je deze commando uit:
+**Nu ga je naar de directory waar het bestand 'docker-compose.yml' is opgeslagen en voer je deze commando uit:**
 
 `docker-compose up -d`
 Dit gaat de MongoDb-container starten in de achtergrond.
@@ -61,7 +61,7 @@ Dit gaat de MongoDb-container starten in de achtergrond.
 ![Screenshot (266)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/d80efaec-591c-47d6-8000-8f0c00605a4c)
 
 
-Controleer of je container draait via deze commando:
+**Controleer of je container draait via deze commando:**
 
 `docker-compose ps`
 
@@ -73,7 +73,7 @@ Verbinden met MongoDB:
 
 Normaal zou je nu kunnen verbinden met je mongodb-database. Stel je MongoDb-client verbinding naar 'mongodb://localhost:21017'.
 
-Het beheren van je MongoDB container:
+**Het beheren van je MongoDB container:**
 
 Om de logs te zien:
 
@@ -81,7 +81,7 @@ Om de logs te zien:
 
 ![Screenshot (268)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/549768d2-f884-4c3f-a9bf-dfb2874d73cf)
 
-Om de container stop te zetten:
+**Om de container stop te zetten:**
 
 `docker-compose down`
 
@@ -91,10 +91,4 @@ Om de container stop te zetten:
 
 Zo we hebben dus een MongoDB-database opgezet en beheerd via Docker Compose.
 
-
-
-
-
-
-
-
+![1_doAg1_fMQKWFoub-6gwUiQ](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/87db146c-ab2e-431d-8471-fd574c4142e5)
