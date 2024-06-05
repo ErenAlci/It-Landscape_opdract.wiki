@@ -21,11 +21,14 @@ Hier is een voorbeeld van één container en ook waar je de containers ziet op d
 * > Download Docker Desktop van de officiële website. ( https://www.docker.com/) 
 
 * > Voer de installer uit en volg de instructies op het scherm.
+![Screenshot (255)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/4b49683d-80b3-4562-9c90-4b4f6a331b32)
 
 * > Start Docker Desktop via het startmenu.
 
 * > Controleer de installatie door een Command Prompt te openen en het volgende commando uit te voeren:
+![Screenshot (257)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/5a4117d0-dabe-4c4f-bec4-68f35737f621)
 
+* > Hieronder zie je de commando die we gebruiken om de installatie te controleren: 
 * > `docker run hello-world`
 
 ### Installeer docker Voor macOS:
