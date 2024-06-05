@@ -109,14 +109,23 @@ Open je webbrowser en ga naar http://localhost:8080. Je ziet nu het installatiep
 
 
 Selecteer je taal en klik op "Doorgaan".
+
 Vul de database details in zoals aangegeven in je docker-compose.yml bestand:
+
 Database Name: exampledb
+
 Username: exampleuser
+
 Password: examplepass
+
 Database Host: db
+
 Table Prefix: wp_
+
 Klik op "Submit" en daarna op "Run the installation".
+
 Vul de vereiste informatie in voor je website zoals de sitetitel, gebruikersnaam, wachtwoord en e-mailadres en klik op "Install WordPress".
+
 ![Screenshot (223)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/f04a5ef7-0415-4176-9be8-00911c54fc35)
  
 
