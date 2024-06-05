@@ -43,6 +43,35 @@ Hier is een voorbeeld van één container en ook waar je de containers ziet op d
 * > Open een terminal en voer het volgende commando uit:
 * > docker run hello-world
 
+### Installeer docker voor Linux bv ubuntu:
+* Installeer vereiste pakketten:
+
+`sudo apt-get update`
+`sudo apt-get install \`
+    `ca-certificates \`
+    `curl \`
+    `gnupg \`
+    `lsb-release`
+
+* Voeg de officiële Docker GPG-sleutel toe:
+
+
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
+* Voeg de Docker-repository toe:
+
+
+echo \
+  "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/ubuntu \
+  $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+* Installeer Docker Engine:
+
+`sudo apt-get update`
+`sudo apt-get install docker-ce docker-ce-cli containerd.io`
+
+* Controleer de installatie:
+
+`sudo docker run hello-world`
+
 ### Basis-Commandos voor docker:
 **Controleer Docker Versie:**
 `docker --version`
