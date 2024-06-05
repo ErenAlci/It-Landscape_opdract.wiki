@@ -20,6 +20,8 @@ Hier is een voorbeeld van één container en ook waar je de containers ziet op d
 ### Hoe installeer je docker voor windows? 
 * > Download Docker Desktop van de officiële website. ( https://www.docker.com/) 
 
+![IMG_9894](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/883db9da-d858-4baa-b0b8-d1989768dfb3)
+
 * > Voer de installer uit en volg de instructies op het scherm.
 ![Screenshot (255)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/4b49683d-80b3-4562-9c90-4b4f6a331b32)
 
