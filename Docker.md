@@ -80,20 +80,23 @@ curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o 
 `sudo docker run hello-world`
 
 ### Basis-Commandos voor docker:
+
+`docker run`
+De commando docker run word gebruikt om een container te starten van een opgegeven docker image.
+
+![Screenshot (259)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/a13d8103-a8d4-4c11-a5dc-2bbc5c2c5d96)
+
+`docker build`
+
+docker build commando word gebruikt om docker images te bouwen vanuit een docker file.
+
+![Screenshot (260)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/e3da5446-8458-41ce-8446-289a3370a553)
+
+
 **Controleer Docker Versie:**
 `docker --version`
 
 ![Screenshot (246)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/e076066c-ee18-4867-95ee-6c2e580ee1d2)
-
-
-
-
-**Hulp bij Docker:**
-`docker --help`
-
-![Screenshot (248)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/cadaccef-d5a7-40e7-9a10-681532c6d2d0)
-![Screenshot (247)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/ec253f5c-ce8f-498a-b23c-d74c422406f6)
-
 
 **Start een Container:**
 `docker run -d --name <container_naam> <afbeelding_naam>`
