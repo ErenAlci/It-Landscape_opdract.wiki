@@ -108,6 +108,11 @@ Als je -a toevoegd toont hij ook alle gestopte containers.
 **`docker images `**
 Docker images commando toont een lijst van alle docker images die op het systeem staan.
 
+![Screenshot (262)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/a2190fee-9880-4fd9-a719-25994e0364f2)
+
+Als er een specifieke image is die je wilt zien schrijf je: 
+`docker images <naam_van_image>`
+
 ### Dockerfile:
 
 Een Dockerfile is een tekstbestand dat instructies bevat voor het bouwen van een Docker-afbeelding. Het specificeert de basisbestanden, configuraties en stappen die nodig zijn om een containeromgeving te creëren. Dit bestand is een essentieel onderdeel van het automatiseren van het bouwen van Docker-afbeeldingen.
