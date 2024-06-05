@@ -38,13 +38,13 @@ Gebruikersrollen en -permissies: Bepaal wie wat kan doen binnen het CMS, waardoo
 * Samenwerking: Meerdere gebruikers kunnen tegelijkertijd werken aan verschillende onderdelen van de website.
 
 ### Nadelen van een CMS:
-* Beveiligingsrisico's: Omdat CMS's populair zijn, kunnen ze een doelwit zijn voor hackers. Regelmatige updates en goede beveiligingspraktijken zijn essentieel.
+* > Beveiligingsrisico's: Omdat CMS's populair zijn, kunnen ze een doelwit zijn voor hackers. Regelmatige updates en goede beveiligingspraktijken zijn essentieel.
 
-* Beperkingen in maatwerk: Hoewel CMS's veel flexibiliteit bieden, kunnen zeer specifieke maatwerkbehoeften soms moeilijk te implementeren zijn.
+* > Beperkingen in maatwerk: Hoewel CMS's veel flexibiliteit bieden, kunnen zeer specifieke maatwerkbehoeften soms moeilijk te implementeren zijn.
 
-* Prestatieproblemen: Bij het toevoegen van te veel plugins of het gebruik van complexe thema's kan de prestaties van de website beïnvloed worden.
+* > Prestatieproblemen: Bij het toevoegen van te veel plugins of het gebruik van complexe thema's kan de prestaties van de website beïnvloed worden.
 
-* Een CMS speelt een cruciale rol in het moderne webbeheer, waardoor organisaties van elke grootte efficiënt hun digitale aanwezigheid kunnen beheren en uitbreiden.
+* > Een CMS speelt een cruciale rol in het moderne webbeheer, waardoor organisaties van elke grootte efficiënt hun digitale aanwezigheid kunnen beheren en uitbreiden.
 
 ### # Hoe Werkt CMS? 
 
