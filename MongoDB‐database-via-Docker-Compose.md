@@ -9,4 +9,4 @@ MongoDB is een bronbeschikbaar, platformonafhankelijk, documentgeoriënteerd dat
 MongoDB hun release was op 11 februari 2009 uitgevonden door Mongodb inc.
 
 ### We gaan met docker compose een mongoDB-database opzetten en beheren:
-Installeer docker en docker compose [hier] (https://github.com/ErenAlci/It-Landscape_opdract/wiki/Docker#hoe-installeer-je-docker-voor-windows)
+Installeer docker en docker compose [druk hier als je het nog niet gedaan hebt ](https://github.com/ErenAlci/It-Landscape_opdract/wiki/Docker#hoe-installeer-je-docker-voor-windows)
