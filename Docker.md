@@ -99,4 +99,31 @@ Dat is dus hoe we met onze dockerfile werken.
 
 ### **Wat is DockerCompose ?**
 
+Docker Compose is een tool die wordt gebruikt voor het definiëren en beheren van multi-container Docker-applicaties. 
+Het wet je in staat om de services die je applicatie nodig heeft bv een webserver,database etc te definiëren in een YAML-bestand.
+Dan kan je vervolgens met een enkele opdracht alle services opstarten,beheren en stoppen
+Definiëren van services: In een bestand genaamd docker-compose.yml definieer je de verschillende services die je applicatie nodig heeft. Bijvoorbeeld, je kunt een service definiëren voor een webserver en een andere voor een database.
+
+**YAML-bestand: **
+Het docker-compose.yml bestand gebruikt YAML (Yet Another Markup Language) om de configuraties op een leesbare manier te beschrijven. Hier is een eenvoudig voorbeeld van zo'n bestand:
+![Screenshot (1395)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/fb097386-e702-4242-9f7f-c93a1b53394e)
+
+Hieronder is de code: 
+
+`version: '3'`
+`services:`
+  `web:`
+    `image: nginx:latest`
+    `ports:`
+     `- "80:80"`
+  `db:`
+   `image: mysql:latest`
+   `environment:`
+      `MYSQL_ROOT_PASSWORD: example`
+
+**Opstarten van services:** Met de opdracht docker-compose up start je alle gedefinieerde services. Docker Compose zorgt ervoor dat de containers in de juiste volgorde worden gestart, afhankelijk van eventuele afhankelijkheden tussen services.
+
+`Beheren van containers:` Je kunt met Docker Compose eenvoudig de status van je containers controleren, logs bekijken en de services herstarten. Bijvoorbeeld, met docker-compose down kun je alle services stoppen en de containers verwijderen.
+
+`Samenwerking en versiebeheer:` Omdat de configuratie in een tekstbestand staat, kun je het eenvoudig delen en beheren met versiebeheersystemen zoals Git. Dit maakt het gemakkelijk voor teams om samen te werken aan dezelfde configuraties.
 
