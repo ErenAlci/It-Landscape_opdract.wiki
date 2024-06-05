@@ -36,3 +36,28 @@ Open je bestand die je 'docker-compose.yml' hebt genoemd en voeg deze code toe i
   `mongo-data:`
 
 ![Screenshot (265)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/59cfd984-c587-452c-9f10-25efd1a094cc)
+
+****In onze configuartie zie je content , ik zal deze hieronder uitleggen:****
+
+* > 'version' Toont welke versie van docker compose het is.
+
+* > Onder services geef je de Mongodb-dienst aan.
+
+* > Dan hebben we 'image: mongo:latest' dit geeft aan dat we de laatste mongodb docker-image aan het gebruiken zijn.
+
+* > 'container-name' stelt de naam in van de container naar 'mongodb'
+
+* > 'ports' geeft aan dat poort 21017 van de container word doorgegeven naar poort 27017 op de host.
+
+* > 'volumes' definieert een named volume 'mongo-data' om gegevens op te slaan.
+
+### Opstarten van de MongoDB container:
+
+Nu ga je naar de directory waar het bestand 'docker-compose.yml' is opgeslagen en voer je deze commando uit:
+`docker-compose up -d`
+Dit gaat de MongoDb-container starten in de achtergrond.
+
+Controleren of je container draait via deze commando:
+docker-compose ps
+
+
