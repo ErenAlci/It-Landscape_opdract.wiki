@@ -123,7 +123,7 @@ Hieronder is de code:
 
 **Opstarten van services:** Met de opdracht docker-compose up start je alle gedefinieerde services. Docker Compose zorgt ervoor dat de containers in de juiste volgorde worden gestart, afhankelijk van eventuele afhankelijkheden tussen services.
 
-`Beheren van containers:` Je kunt met Docker Compose eenvoudig de status van je containers controleren, logs bekijken en de services herstarten. Bijvoorbeeld, met docker-compose down kun je alle services stoppen en de containers verwijderen.
+**Beheren van containers:** Je kunt met Docker Compose eenvoudig de status van je containers controleren, logs bekijken en de services herstarten. Bijvoorbeeld, met docker-compose down kun je alle services stoppen en de containers verwijderen.
 
-`Samenwerking en versiebeheer:` Omdat de configuratie in een tekstbestand staat, kun je het eenvoudig delen en beheren met versiebeheersystemen zoals Git. Dit maakt het gemakkelijk voor teams om samen te werken aan dezelfde configuraties.
+**Samenwerking en versiebeheer:** Omdat de configuratie in een tekstbestand staat, kun je het eenvoudig delen en beheren met versiebeheersystemen zoals Git. Dit maakt het gemakkelijk voor teams om samen te werken aan dezelfde configuraties.
 
