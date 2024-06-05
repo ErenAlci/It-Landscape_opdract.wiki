@@ -9,4 +9,30 @@ MongoDB is een bronbeschikbaar, platformonafhankelijk, documentgeoriënteerd dat
 MongoDB hun release was op 11 februari 2009 uitgevonden door Mongodb inc.
 
 ### We gaan met docker compose een mongoDB-database opzetten en beheren:
-Installeer docker en docker compose [druk hier als je het nog niet gedaan hebt ](https://github.com/ErenAlci/It-Landscape_opdract/wiki/Docker#hoe-installeer-je-docker-voor-windows)
+* Installeer docker en docker compose [druk hier als je het nog niet gedaan hebt ](https://github.com/ErenAlci/It-Landscape_opdract/wiki/Docker#hoe-installeer-je-docker-voor-windows)
+
+### Maak een Docker Compose bestand: 
+* Je moet een nieuwe directory aanmaken en er dan naar navigeren.
+![Screenshot (263)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/ae849ad6-42b8-4f84-bc48-44ad8f05d2e0)
+
+* Maak daarna een bestand in je directory die 'docker-compose.yml' noemt.
+![Screenshot (264)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/fb4c4c10-d4a0-4339-853b-c00d2f664d70)
+
+### Docker Compose configuartie:
+
+Open je bestand die je 'docker-compose.yml' hebt genoemd en voeg deze code toe in het bestand: 
+
+`version: '3.8'`
+`services:`
+  `mongo:`
+    `image: mongo:latest`
+    `container_name: mongodb`
+    `ports:`
+      
+`"27017:27017"`
+  `volumes:`
+`mongo-data:/data/db`
+`volumes:`
+  `mongo-data:`
+
+![Screenshot (265)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/59cfd984-c587-452c-9f10-25efd1a094cc)
