@@ -105,11 +105,8 @@ Als je -a toevoegd toont hij ook alle gestopte containers.
 
 ![Screenshot (246)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/e076066c-ee18-4867-95ee-6c2e580ee1d2)
 
-**Start een Container:**
-`docker run -d --name <container_naam> <afbeelding_naam>`
-
-**Voorbeeld:**
-`docker run -d --name eren boom`
+**`docker images `**
+Docker images commando toont een lijst van alle docker images die op het systeem staan.
 
 ### Dockerfile:
 
