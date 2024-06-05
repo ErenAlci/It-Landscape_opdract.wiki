@@ -29,13 +29,13 @@ Gebruikersrollen en -permissies: Bepaal wie wat kan doen binnen het CMS, waardoo
 * Magento
 
 ### Voordelen van een CMS
-* Gebruiksgemak: Gebruikers hoeven geen experts te zijn in webontwikkeling om content te creëren en te beheren.
+* > Gebruiksgemak: Gebruikers hoeven geen experts te zijn in webontwikkeling om content te creëren en te beheren.
 
-* Snelheid: Versnelt het proces van contentcreatie en -publicatie aanzienlijk.
+* > Snelheid: Versnelt het proces van contentcreatie en -publicatie aanzienlijk.
 
-* Flexibiliteit en schaalbaarheid: CMS's kunnen worden uitgebreid en aangepast naarmate de behoeften van de website veranderen.
+* > Flexibiliteit en schaalbaarheid: CMS's kunnen worden uitgebreid en aangepast naarmate de behoeften van de website veranderen.
 
-* Samenwerking: Meerdere gebruikers kunnen tegelijkertijd werken aan verschillende onderdelen van de website.
+* > Samenwerking: Meerdere gebruikers kunnen tegelijkertijd werken aan verschillende onderdelen van de website.
 
 ### Nadelen van een CMS:
 * > Beveiligingsrisico's: Omdat CMS's populair zijn, kunnen ze een doelwit zijn voor hackers. Regelmatige updates en goede beveiligingspraktijken zijn essentieel.
