@@ -54,10 +54,24 @@ Open je bestand die je 'docker-compose.yml' hebt genoemd en voeg deze code toe i
 ### Opstarten van de MongoDB container:
 
 Nu ga je naar de directory waar het bestand 'docker-compose.yml' is opgeslagen en voer je deze commando uit:
+
 `docker-compose up -d`
 Dit gaat de MongoDb-container starten in de achtergrond.
 
-Controleren of je container draait via deze commando:
-docker-compose ps
+![Screenshot (266)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/d80efaec-591c-47d6-8000-8f0c00605a4c)
+
+
+Controleer of je container draait via deze commando:
+
+`docker-compose ps`
+
+![Screenshot (267)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/ee0358e0-5f46-42d1-a066-21c4c018d86f)
+
+Dit toont dus een lijst met draaiende containers.
+
+Verbinden met MongoDB:
+
+Normaal zou je nu kunnen verbinden met je mongodb-database. Stel je MongoDb-client verbinding naar 'mongodb://localhost:21017'.
+
 
 
