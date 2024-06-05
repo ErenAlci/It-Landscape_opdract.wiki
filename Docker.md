@@ -28,6 +28,21 @@ Hier is een voorbeeld van één container en ook waar je de containers ziet op d
 
 * > `docker run hello-world`
 
+### Installeer docker Voor macOS:
+* Download Docker Desktop:
+
+* > Ga naar de Docker Hub en download Docker Desktop voor macOS.
+* > Installeer Docker Desktop:
+
+* > Open het gedownloade .dmg bestand en sleep het Docker-pictogram naar de map Applications.
+* > Start Docker Desktop:
+
+* > Ga naar de map Applications en open Docker.
+* > Controleer de installatie:
+
+* > Open een terminal en voer het volgende commando uit:
+* > docker run hello-world
+
 ### Basis-Commandos voor docker:
 **Controleer Docker Versie:**
 `docker --version`
