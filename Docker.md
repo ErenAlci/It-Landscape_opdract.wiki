@@ -26,6 +26,7 @@ Hier is een voorbeeld van één container en ook waar je de containers ziet op d
 ![Screenshot (255)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/4b49683d-80b3-4562-9c90-4b4f6a331b32)
 
 * > Start Docker Desktop via het startmenu.
+![Screenshot (258)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/19a802ff-2e6f-417d-bbe9-421eec0c3925)
 
 * > Controleer de installatie door een Command Prompt te openen en het volgende commando uit te voeren:
 ![Screenshot (257)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/5a4117d0-dabe-4c4f-bec4-68f35737f621)
