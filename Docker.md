@@ -5,7 +5,7 @@ Het kan vooral nuttig zijn voor toepassingen zoals serverdiensten en voor comman
 In theorie krijg je ook grafische applicaties aan de praat met docker.
 Docker werkt met containertechnologie.
 
-**Door wie is docker uitgevonden? **
+**Door wie is docker uitgevonden?**
 
 Docker werd ontwikkeld door Solomon Hykes.
 Hij was een oprichter van het bedrijf dotCloud.
