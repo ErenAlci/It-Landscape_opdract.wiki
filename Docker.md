@@ -160,7 +160,7 @@ Het wet je in staat om de services die je applicatie nodig heeft bv een webserve
 Dan kan je vervolgens met een enkele opdracht alle services opstarten,beheren en stoppen
 Definiëren van services: In een bestand genaamd docker-compose.yml definieer je de verschillende services die je applicatie nodig heeft. Bijvoorbeeld, je kunt een service definiëren voor een webserver en een andere voor een database.
 
-**YAML-bestand: **
+**YAML-bestand:**
 Het docker-compose.yml bestand gebruikt YAML (Yet Another Markup Language) om de configuraties op een leesbare manier te beschrijven. Hier is een eenvoudig voorbeeld van zo'n bestand:
 ![Screenshot (1395)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/fb097386-e702-4242-9f7f-c93a1b53394e)
 
