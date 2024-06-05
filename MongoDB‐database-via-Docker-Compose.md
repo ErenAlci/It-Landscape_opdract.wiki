@@ -73,5 +73,28 @@ Verbinden met MongoDB:
 
 Normaal zou je nu kunnen verbinden met je mongodb-database. Stel je MongoDb-client verbinding naar 'mongodb://localhost:21017'.
 
+Het beheren van je MongoDB container:
+
+Om de logs te zien:
+
+`docker-compose logs -f`
+
+![Screenshot (268)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/549768d2-f884-4c3f-a9bf-dfb2874d73cf)
+
+Om de container stop te zetten:
+
+`docker-compose down`
+
+
+![Screenshot (269)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/749a01db-2037-49c2-a5ab-7c14b1ce2852)
+
+
+Zo we hebben dus een MongoDB-database opgezet en beheerd via Docker Compose.
+
+
+
+
+
+
 
 
