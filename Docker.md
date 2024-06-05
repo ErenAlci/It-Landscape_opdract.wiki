@@ -17,16 +17,16 @@ Eenvoudig gezegd is een Docker container een geïsoleerde ruimte voor een applic
 Hier is een voorbeeld van één container en ook waar je de containers ziet op docker hub:
 ![Screenshot (245)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/132a9c06-f88f-4f86-96a4-48cfb660e518)
 
-### Hoe installeer je docker? 
-Download Docker Desktop van de officiële website. ( https://www.docker.com/) 
+### Hoe installeer je docker voor windows? 
+* > Download Docker Desktop van de officiële website. ( https://www.docker.com/) 
 
-Voer de installer uit en volg de instructies op het scherm.
+* > Voer de installer uit en volg de instructies op het scherm.
 
-Start Docker Desktop via het startmenu.
+* > Start Docker Desktop via het startmenu.
 
-Controleer de installatie door een Command Prompt te openen en het volgende commando uit te voeren:
+* > Controleer de installatie door een Command Prompt te openen en het volgende commando uit te voeren:
 
-`docker run hello-world`
+* > `docker run hello-world`
 
 ### Basis-Commandos voor docker:
 **Controleer Docker Versie:**
