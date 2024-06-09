@@ -93,5 +93,16 @@ Zo we hebben dus een MongoDB-database opgezet en beheerd via Docker Compose.
 
 Dan hebben we de tool MongoDB Compass
 
+We gaan op google zoeken naar [MongoDB compass ](https://www.mongodb.com/products/tools/compass)
+![Screenshot (284)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/cd22dfde-5224-478a-8cdf-88ba281db570)
+
+Nu ga je de app runnen en zie je normaal dit:
+![Screenshot (277)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/3e28c687-adfb-41c0-a5bd-af4329065f3c)
+
+Dan ga je een nieuwe connection aanmaken en stel je je  MongoDb-client verbinding naar 'mongodb://localhost:21017'zoals ik hierboven al had vermeld.
+![Screenshot (278)](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/15954937-b58a-4052-9c18-e8f2684f9076)
+
+Zo hebben we dus alles gezien zoals het moet en hoe je een tool kunt gebruiken om je database te kunnen beheren.
+
 
 ![1_doAg1_fMQKWFoub-6gwUiQ](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/87db146c-ab2e-431d-8471-fd574c4142e5)
