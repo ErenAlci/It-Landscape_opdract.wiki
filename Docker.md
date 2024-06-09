@@ -1,9 +1,10 @@
 ### Inleiding
 ### Wat is Docker?
-Docker is een software die gemaakt is voor systeembeheerders en ontwikelaars.
-Het kan vooral nuttig zijn voor toepassingen zoals serverdiensten en voor commandline-tools. 
-In theorie krijg je ook grafische applicaties aan de praat met docker.
-Docker werkt met containertechnologie.
+Docker is een open source platform voor het ontwikkelen van applicaties in een sandbox.
+Met Docker kunnen ontwikkelaars software en de bijbehorende configuratie verpakken in gestandaardiseerde Docker-images. Deze images kunnen vervolgens eenvoudig worden gedistribueerd en geïmplementeerd op verschillende platforms.
+Docker is een heel groot platform geworden en is heel bekend nu.
+
+
 
 ### **Door wie is docker uitgevonden?**
 
