@@ -91,4 +91,7 @@ Om de logs te zien:
 
 Zo we hebben dus een MongoDB-database opgezet en beheerd via Docker Compose.
 
+Dan hebben we de tool MongoDB Compass
+
+
 ![1_doAg1_fMQKWFoub-6gwUiQ](https://github.com/ErenAlci/It-Landscape_opdract/assets/145167083/87db146c-ab2e-431d-8471-fd574c4142e5)
